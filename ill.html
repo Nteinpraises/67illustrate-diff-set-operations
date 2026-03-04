@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //intersection
+        const set =new set([1,12,13,24,6]);
+        const set2 =new set([1,22,2,24,6]);
+        const intersection=new set([...set].filter(a =>seta.has(a)));
+
+        for(let cmon of set){
+               if (set2.has(cmon)) {
+                intersection.add(cmon);
+               }
+        }
+        console.log(intersection);
+        //difference ie elment in st1 but not st2
+        const st =new set([1,12,13,24,6]);
+        const st2 =new set([1,22,2,24,6]);
+
+        const intersectin=new set([...set].filter(a =>st2.has(a)));
+        const difference=new set([...set].filter(a =>!st2.has(a)));
+
+        console.log(difference);
+
+    </script>
+</body>
+</html>
